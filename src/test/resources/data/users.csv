@@ -1,0 +1,56 @@
+cart_company ,full_name ,address ,postal_code ,city ,cart_country ,phone ,email ,comment 
+Tech Solutions LLC,Олександр Петренко,"«вул. Хрещатик, 1»",1001,Київ,UA,(+380)670000002,ivan@test.ua,Тест локального замовлення
+Global Trade Corp,John Doe,123 Maple Avenue,2100,Mountain View,US,(+1)6502530000,olena@test.ua,Standard shipping
+Retail Plus,Maria Garcia,Calle Mayor 15,28013,London,GB,(+44)2079460958,stepan@test.ua,Urgent
+Eco Friendly UI,Ірина Сидоренко,"«пр-т Миру, 10, кв. 5»",65000,Berlin,DE,(+49)301234567,john.s@us-corp.com,No comment
+Nordic Designs,Lars Jensen,Strandvejen 4,10001,Warsaw,PL,(+48)221234567,piotr@test.pl,Dziękuję
+GreenField Trade,Ігор Лисенко,"вул. Тестова, 181",52768,Київ,UA,(+48)108046798,ігор.лисенко0@example.com,Оплата карткою
+BlueWave Solutions,Anna Müller,"вул. Тестова, 68",60383,Одеса,UA,(+39)249921633,anna.müller1@example.com,Доставка після 18:00
+NextGen Logistics,Luca Bianchi,"вул. Тестова, 166",54041,Rome,IT,(+33)323354896,luca.bianchi2@example.com,Без коментарів
+Skyline Systems,Дмитро Бондар,"вул. Тестова, 62",37315,Rome,IT,(+48)187709125,дмитро.бондар3@example.com,Тестове замовлення
+CloudNine IT,Андрій Коваль,"вул. Тестова, 114",37533,Харків,UA,(+39)964496093,андрій.коваль4@example.com,Корпоративне замовлення
+BlueWave Solutions,Pierre Dubois,"вул. Тестова, 5",66819,Vienna,AT,(+33)356604929,pierre.dubois5@example.com,Потрібен дзвінок перед доставкою
+Vertex Solutions,John Smith,"вул. Тестова, 64",45496,Madrid,ES,(+380)291742046,john.smith6@example.com,Тестове замовлення
+IronCore Industries,Роман Поліщук,"вул. Тестова, 117",69056,Madrid,ES,(+48)572232711,роман.поліщук7@example.com,Тестове замовлення
+Vertex Solutions,Ігор Лисенко,"вул. Тестова, 14",16745,Харків,UA,(+33)270819235,ігор.лисенко8@example.com,Тестове замовлення
+Atlas Dynamics,Андрій Коваль,"вул. Тестова, 128",18127,Munich,DE,(+34)873483061,андрій.коваль9@example.com,Потрібен дзвінок перед доставкою
+Axiom Corp,Олена Мельник,"вул. Тестова, 128",95503,Одеса,UA,(+33)724669754,олена.мельник10@example.com,Тестове замовлення
+GreenField Trade,Luca Bianchi,"вул. Тестова, 174",81720,Warsaw,PL,(+380)397113982,luca.bianchi11@example.com,Тестове замовлення
+CloudNine IT,Максим Шевченко,"вул. Тестова, 136",96701,Warsaw,PL,(+380)858888887,максим.шевченко12@example.com,Оплата карткою
+Omega Retail,Luca Bianchi,"вул. Тестова, 195",92854,Berlin,DE,(+380)325765076,luca.bianchi13@example.com,Без коментарів
+IronCore Industries,Максим Шевченко,"вул. Тестова, 123",16272,Харків,UA,(+49)465959652,максим.шевченко14@example.com,Корпоративне замовлення
+NovaTech Group,Ігор Лисенко,"вул. Тестова, 152",42958,Rome,IT,(+48)445028031,ігор.лисенко15@example.com,Оплата по рахунку
+Vertex Solutions,Світлана Кравчук,"вул. Тестова, 153",38603,Berlin,DE,(+33)171670383,світлана.кравчук16@example.com,Доставка після 18:00
+BlueWave Solutions,Luca Bianchi,"вул. Тестова, 191",74733,Одеса,UA,(+49)648614161,luca.bianchi17@example.com,Постійний клієнт
+Vertex Solutions,Андрій Коваль,"вул. Тестова, 4",19833,Paris,FR,(+33)642298247,андрій.коваль18@example.com,Оплата по рахунку
+Atlas Dynamics,Світлана Кравчук,"вул. Тестова, 32",45877,Vienna,AT,(+49)617383007,світлана.кравчук19@example.com,Оплата карткою
+Prime Solutions,Олена Мельник,"вул. Тестова, 114",29446,Madrid,ES,(+49)967780980,олена.мельник20@example.com,Термінова доставка
+Skyline Systems,Дмитро Бондар,"вул. Тестова, 56",25812,Київ,UA,(+34)675952754,дмитро.бондар21@example.com,Самовивіз
+Vertex Solutions,Дмитро Бондар,"вул. Тестова, 156",47948,Madrid,ES,(+48)685390514,дмитро.бондар22@example.com,Корпоративне замовлення
+Axiom Corp,Андрій Коваль,"вул. Тестова, 116",36407,Warsaw,PL,(+34)927929401,андрій.коваль23@example.com,Доставка після 18:00
+Solaris Labs,Pierre Dubois,"вул. Тестова, 5",16882,Rome,IT,(+33)488610207,pierre.dubois24@example.com,Доставка після 18:00
+Vertex Solutions,Carlos Fernandez,"вул. Тестова, 46",84036,Berlin,DE,(+49)253185305,carlos.fernandez25@example.com,Оплата по рахунку
+Vertex Solutions,Carlos Fernandez,"вул. Тестова, 43",66236,Одеса,UA,(+48)360709606,carlos.fernandez26@example.com,Оплата по рахунку
+Digital Harbor,Олена Мельник,"вул. Тестова, 105",47139,Paris,FR,(+49)371204458,олена.мельник27@example.com,Термінова доставка
+UrbanSoft,John Smith,"вул. Тестова, 48",35101,Krakow,PL,(+49)346856314,john.smith28@example.com,Потрібен дзвінок перед доставкою
+CloudNine IT,Pierre Dubois,"вул. Тестова, 113",34210,Berlin,DE,(+39)852763424,pierre.dubois29@example.com,Постійний клієнт
+Axiom Corp,Marta Nowak,"вул. Тестова, 138",98750,Madrid,ES,(+380)369098053,marta.nowak30@example.com,Самовивіз
+NextGen Logistics,Олена Мельник,"вул. Тестова, 1",24419,Харків,UA,(+380)774517065,олена.мельник31@example.com,Оплата по рахунку
+NextGen Logistics,Дмитро Бондар,"вул. Тестова, 31",36623,Berlin,DE,(+39)286699106,дмитро.бондар32@example.com,Корпоративне замовлення
+NovaTech Group,Світлана Кравчук,"вул. Тестова, 190",48778,Vienna,AT,(+380)638374107,світлана.кравчук33@example.com,Потрібен дзвінок перед доставкою
+IronCore Industries,Luca Bianchi,"вул. Тестова, 155",48997,Paris,FR,(+380)449019027,luca.bianchi34@example.com,Самовивіз
+Digital Harbor,Marta Nowak,"вул. Тестова, 26",25482,Львів,UA,(+49)415628613,marta.nowak35@example.com,Корпоративне замовлення
+Skyline Systems,Олена Мельник,"вул. Тестова, 188",47432,Madrid,ES,(+49)906972572,олена.мельник36@example.com,Тестове замовлення
+Omega Retail,Світлана Кравчук,"вул. Тестова, 6",76912,Одеса,UA,(+48)230355736,світлана.кравчук37@example.com,Без коментарів
+BlueWave Solutions,Emma Wilson,"вул. Тестова, 165",43607,Munich,DE,(+33)131741071,emma.wilson38@example.com,Корпоративне замовлення
+Prime Solutions,Дмитро Бондар,"вул. Тестова, 114",49341,Львів,UA,(+380)305035725,дмитро.бондар39@example.com,Потрібен дзвінок перед доставкою
+Solaris Labs,Ігор Лисенко,"вул. Тестова, 173",61541,Krakow,PL,(+48)183155786,ігор.лисенко40@example.com,Оплата карткою
+Prime Solutions,Дмитро Бондар,"вул. Тестова, 115",47898,Одеса,UA,(+380)469777316,дмитро.бондар41@example.com,Потрібен дзвінок перед доставкою
+Digital Harbor,Marta Nowak,"вул. Тестова, 10",63704,Харків,UA,(+39)358255917,marta.nowak42@example.com,Доставка після 18:00
+Digital Harbor,Світлана Кравчук,"вул. Тестова, 45",22771,Warsaw,PL,(+39)730441203,світлана.кравчук43@example.com,Корпоративне замовлення
+Vertex Solutions,Наталія Романюк,"вул. Тестова, 8",61138,Одеса,UA,(+48)874634686,наталія.романюк44@example.com,Потрібен дзвінок перед доставкою
+Axiom Corp,Pierre Dubois,"вул. Тестова, 78",30710,Харків,UA,(+48)660503087,pierre.dubois45@example.com,Потрібен дзвінок перед доставкою
+Digital Harbor,Anna Müller,"вул. Тестова, 33",23505,Одеса,UA,(+380)326322420,anna.müller46@example.com,Без коментарів
+Axiom Corp,Luca Bianchi,"вул. Тестова, 25",98394,Київ,UA,(+34)775404806,luca.bianchi47@example.com,Без коментарів
+NovaTech Group,Олена Мельник,"вул. Тестова, 65",62652,Warsaw,PL,(+33)487141949,олена.мельник48@example.com,Термінова доставка
+Prime Solutions,Світлана Кравчук,"вул. Тестова, 140",46802,Харків,UA,(+39)163854098,світлана.кравчук49@example.com,Без коментарів
